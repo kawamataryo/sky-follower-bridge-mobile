@@ -1,0 +1,6 @@
+piece: mobile-dev
+provider: claude
+model: opus
+language: ja
+auto_pr: false
+concurrency: 1

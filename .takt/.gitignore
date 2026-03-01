@@ -1,0 +1,16 @@
+# Ignore everything by default
+*
+
+# This file itself
+!.gitignore
+
+# Project configuration
+!config.yaml
+
+# Pieces (version-controlled)
+!pieces/
+!pieces/**
+
+# Facets (version-controlled)
+!facets/
+!facets/**

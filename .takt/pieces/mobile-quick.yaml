@@ -1,0 +1,34 @@
+name: mobile-quick
+description: 軽量パススルーピース（小さな修正・調査用）
+piece_config:
+  provider_options:
+    codex:
+      network_access: true
+    opencode:
+      network_access: true
+max_movements: 5
+initial_movement: implement
+movements:
+  - name: implement
+    edit: true
+    persona: mobile-coder
+    policy:
+      - mobile-coding
+    knowledge:
+      - mobile-project
+      - expo-react-native
+    allowed_tools:
+      - Read
+      - Glob
+      - Grep
+      - Edit
+      - Write
+      - Bash
+      - WebSearch
+      - WebFetch
+    required_permission_mode: edit
+    rules:
+      - condition: 実装が完了した
+        next: COMPLETE
+      - condition: 実装を進行できない
+        next: ABORT
